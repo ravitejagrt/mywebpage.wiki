@@ -1,1 +1,1 @@
-Welcome to the mywebpage wiki!
+Welcome to the mywebpage wiki
